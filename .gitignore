@@ -1,0 +1,13 @@
+# 原始抓取内容与临时文件（可由 scripts 复现）
+raw/
+node_modules/
+__pycache__/
+*.pyc
+*.tmp
+*.log
+
+# 本地工具/缓存
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

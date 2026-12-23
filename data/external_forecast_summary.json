@@ -1,0 +1,26 @@
+{
+ "retrieved": "2026-12-23",
+ "seasonal_api": {
+  "url": "https://seasonal-api.open-meteo.com/v1/seasonal?latitude=30.25&longitude=120.43&timezone=Asia%2FShanghai&hourly=temperature_2m,relative_humidity_2m&forecast_days=200",
+  "members": 51,
+  "T_mean": 7.4,
+  "T_median": 7.7,
+  "T_p10": 1.95,
+  "T_p90": 11.8,
+  "U_mean": 76.88,
+  "U_median": 78.0,
+  "U_p10": 62.0,
+  "U_p90": 92.0
+ },
+ "weathercn_90d": {
+  "url": "http://pc.weathercn.com/weather/long/106832/",
+  "date": "2027-01-15",
+  "high": 10,
+  "low": 1,
+  "weather": "间歇性多云"
+ },
+ "official_outlook": {
+  "source": "国家气候中心/浙江省气候中心（公开报道）",
+  "summary": "2026年12月至2027年2月气温总体偏高，前冬冷、后冬暖，1月中旬至2月偏暖；浙江冬季平均气温正常略偏高，偏高幅度大部在0.5℃以内。"
+ }
+}
