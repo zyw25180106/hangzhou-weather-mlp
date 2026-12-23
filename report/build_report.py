@@ -765,7 +765,7 @@ refs = [
     "中国天气网：杭州 90 天天气趋势，http://pc.weathercn.com/weather/long/106832/（2026-12-23 访问）。",
     "中国科普网：别被“暖冬”骗，冷空气仍会突袭，https://www.zgkpw.org.cn/news/content_618962.html（2026-11-25）。",
     "浙江省气候中心冬季预测的公开报道（2026 年 12 月），https://www.163.com/dy/article/LD44U9PI051492LM.html。",
-    "中国气象局 / 中央气象台关于 2026—2027 冬季“前冬冷、后冬暖”的公开报道，http://www.isenlin.cn/shidi/sf_370B9C35FB73470CA1FED0C9ED5F8560_209_8C0B6735583.html（2026-12-23 访问）。",
+    "关于 2026—2027 冬季“前冬冷、后冬暖”的公开报道，http://www.isenlin.cn/shidi/sf_370B9C35FB73470CA1FED0C9ED5F8560_209_8C0B6735583.html（2026-12-23 访问）。",
     f"本实验代码与材料：{REPO}。",
 ]
 for i, ref in enumerate(refs, 1):
